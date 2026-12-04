@@ -1,0 +1,10 @@
+
+cff-version: 1.2.0
+message: "If you use this research project, please cite it as follows."
+authors:
+  - family-names: "Shuvo"
+    given-names: "A.K.M. Mahamudul Hasan"
+title: "Artificial Gold Transmutation Research"
+version: 0.1.0
+type: software
+repository-code: "https://github.com/ShuvoTechArchitect/artificial-gold-research"
