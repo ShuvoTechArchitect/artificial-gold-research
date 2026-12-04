@@ -77,3 +77,13 @@ Research website: To be published through GitHub Pages.
 ## Research Disclaimer
 
 This is an independent research initiative. Scientific findings will be reported with appropriate references, transparent methodology, and reproducible computational results.
+## Computational Research Notebooks
+
+### 1. Hg-197 to Au-197 Radioactive Decay Analysis
+
+A preliminary Python-based computational model examining Hg-197 radioactive decay and the idealized formation of stable Au-197.
+
+- [Open Jupyter Notebook](notebooks/01_Hg197_Au197_Decay_Analysis.ipynb)
+- Environment: Google Colab / Python 3
+- Status: Preliminary computational analysis
+- Author: A.K.M. Mahamudul Hasan Shuvo
